@@ -12,7 +12,7 @@ EXPECTED_REFERER = os.getenv("EXPECTED_REFERER", "ccug.office.gunadarma.ac.id")
 FLAG = os.getenv("FLAG", "HF10{c0ngr4t5_y0u_4r3_4n_1nt3rn4l_us3r}")
 
 TARGET_STREAK = int(os.getenv("TARGET_STREAK", "5"))
-TIME_LIMIT = int(os.getenv("TIME_LIMIT", "5"))
+TIME_LIMIT = int(os.getenv("TIME_LIMIT", "10"))
 
 TEMPLATE = """
 <!doctype html>
@@ -52,8 +52,8 @@ TEMPLATE = """
 """
 
 def new_math_challenge():
-    a = random.randint(12, 60)
-    b = random.randint(5, 25)
+    a = random.randint(2, 30)
+    b = random.randint(2, 25)
     c = random.randint(10, 99)
     if random.choice([True, False]):
         expr = f"({a} * {b}) + {c}"
