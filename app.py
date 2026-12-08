@@ -62,7 +62,7 @@ def index():
         return render_template_string(
             TEMPLATE,
             color="#fbbf24",
-            status="403 — Rujukan Intranet Tidak Valid",
+            status="403 — Asal Halaman Nggak Dikenali Nih",
             message=f"Akses ke Backoffice harus dirujuk dari portal utama <code>{EXPECTED_REFERER}</code>."
         ), 403
 
