@@ -1,0 +1,11 @@
+services:
+  ccug-backoffice:
+    build: .
+    ports:
+      - "8080:5000"
+    environment:
+      EXPECTED_ORIGIN: "10.18.32.1"
+      EXPECTED_AGENT: "CCUG-SafeBrowser/1.0"
+      EXPECTED_REFERER: "office.ccug.gunadarma.ac.id"
+      FLAG: "HF10{gokil}"
+    restart: unless-stopped
