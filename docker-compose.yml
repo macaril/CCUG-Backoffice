@@ -4,8 +4,8 @@ services:
     ports:
       - "8080:5000"
     environment:
-      EXPECTED_ORIGIN: "10.18.32.1"
+      EXPECTED_ORIGIN: "10.32.18.11"
       EXPECTED_AGENT: "CCUG-SafeBrowser/1.0"
-      EXPECTED_REFERER: "office.ccug.gunadarma.ac.id"
-      FLAG: "HF10{gokil}"
+      EXPECTED_REFERER: "ccug.office.gunadarma.ac.id"
+      FLAG: "HF10{HTTP_He4der_Man1pul4t10n_1s_4ll0w3d}"
     restart: unless-stopped
